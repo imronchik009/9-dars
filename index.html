@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trafalgar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Mulish', sans-serif;
+            background-color: #fff;
+            color: #1F1534;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 10%;
+        }
+        nav a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: #1F1534;
+            opacity: 0.7;
+        }
+        nav a.active {
+            font-weight: 700;
+            opacity: 1;
+        }
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px 10%;
+        }
+        .hero-text {
+            max-width: 450px;
+        }
+        .hero-text h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #458FF6;
+            color: #fff;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .services {
+            text-align: center;
+            padding: 60px 10%;
+        }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .service-card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+            text-align: left;
+        }
+        .service-card img {
+            width: 50px;
+            margin-bottom: 15px;
+        }
+        .more-info {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 10%;
+        }
+        .more-info img {
+            width: 45%;
+        }
+        .articles {
+            padding: 60px 10%;
+            text-align: center;
+        }
+        .article-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .article-card {
+            background: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+            text-align: left;
+        }
+        .article-card img {
+            width: 100%;
+        }
+        .article-card h4 {
+            padding: 15px;
+            margin: 0;
+        }
+        .article-card p {
+            padding: 0 15px 20px;
+            margin: 0;
+            font-size: 14px;
+            color: #666;
+        }
+        footer {
+            background: linear-gradient(to right, #67C3F3, #458FF6);
+            color: #fff;
+            padding: 40px 10%;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo"><strong>Trafalgar</strong></div>
+    <nav>
+        <a href="#" class="active">Home</a>
+        <a href="#">Find a Doctor</a>
+        <a href="#">Apps</a>
+        <a href="#">Testimonials</a>
+        <a href="#">About us</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Virtual healthcare for you</h1>
+        <p>Trafalgar provides progressive, and affordable healthcare, accessible on mobile and online for everyone</p>
+        <a href="#" class="btn">Consult today</a>
+    </div>
+    <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="Healthcare" width="400">
+</section>
+
+<section class="services">
+    <h2>Our services</h2>
+    <p>We provide to you the best choices for you. Adjust it to your health needs...</p>
+    <div class="service-grid">
+        <div class="service-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/2921/2921822.png" alt="">
+            <h4>Search doctor</h4>
+            <p>Choose your doctor from thousands of specialist, general, and trusted hospitals</p>
+        </div>
+        <div class="service-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/3063/3063176.png" alt="">
+            <h4>Online pharmacy</h4>
+            <p>Buy your medicines with our mobile application with a simple delivery system</p>
+        </div>
+        <div class="service-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/2332/2332755.png" alt="">
+            <h4>Consultation</h4>
+            <p>Free consultation with our trusted doctors and get the best recommendations</p>
+        </div>
+        <div class="service-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/1828/1828843.png" alt="">
+            <h4>Details info</h4>
+            <p>Free consultation with our trusted doctors and get the best recommendations</p>
+        </div>
+        <div class="service-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/4320/4320371.png" alt="">
+            <h4>Emergency care</h4>
+            <p>You can get 24/7 urgent care for yourself or your children and your lovely family</p>
+        </div>
+        <div class="service-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/2989/2989993.png" alt="">
+            <h4>Tracking</h4>
+            <p>Track and save your medical history and health data</p>
+        </div>
+    </div>
+</section>
+
+<section class="more-info">
+    <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="">
+    <div>
+        <h2>Leading healthcare providers</h2>
+        <p>Trafalgar provides progressive, and affordable healthcare, accessible on mobile and online for everyone...</p>
+        <a href="#" class="btn">Learn more</a>
+    </div>
+</section>
+
+<section class="articles">
+    <h2>Check out our latest article</h2>
+    <div class="article-grid">
+        <div class="article-card">
+            <img src="https://via.placeholder.com/400x200" alt="">
+            <h4>Disease detection, check up in the laboratory</h4>
+            <p>In this case, the role of the health laboratory is very important...</p>
+        </div>
+        <div class="article-card">
+            <img src="https://via.placeholder.com/400x200" alt="">
+            <h4>Herbal medicines that are safe for consumption</h4>
+            <p>Herbal medicine is very widely used at this time...</p>
+        </div>
+        <div class="article-card">
+            <img src="https://via.placeholder.com/400x200" alt="">
+            <h4>Natural care for healthy facial skin</h4>
+            <p>In this case, the role of the health laboratory is very important...</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; Trafalgar PTY LTD 2025. All rights reserved</p>
+</footer>
+
+</body>
+</html>
